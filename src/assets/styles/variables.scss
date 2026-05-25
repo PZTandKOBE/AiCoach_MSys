@@ -1,0 +1,26 @@
+/* 强制覆盖 Element Plus 默认变量，确立极简暗黑与运动绿基调 */
+:root.dark {
+  /* 核心强调色：运动绿 */
+  --el-color-primary: #00FF66; 
+  --el-color-primary-light-3: #4DFF94;
+  --el-color-primary-light-5: #80FFB3;
+  --el-color-primary-light-7: #B3FFD1;
+  --el-color-primary-light-9: #E6FFF0;
+  --el-color-primary-dark-2: #00CC52;
+
+  /* 背景色系：纯黑与极暗灰 */
+  --el-bg-color-page: #000000; /* 页面最底层纯黑 */
+  --el-bg-color: #141414;      /* 数据卡片极暗灰 */
+  --el-bg-color-overlay: #141414; /* 弹窗底色 */
+  
+  /* 文本色系 */
+  --el-text-color-primary: #FFFFFF; /* 核心白 */
+  --el-text-color-regular: #E5EAF3;
+  --el-text-color-secondary: #666666; /* 辅助灰 */
+  
+  /* 边框与填充 (剥离边框感) */
+  --el-border-color: #333333;
+  --el-border-color-light: #222222;
+  --el-border-color-lighter: #141414;
+  --el-fill-color-blank: #141414;
+}
